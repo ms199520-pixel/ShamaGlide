@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShamaGlide</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#0a4da3;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+}
+
+nav{
+background:#083a7a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+padding:40px 20px;
+text-align:center;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+button{
+background:#0a4da3;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.calculator input{
+padding:10px;
+margin:10px;
+width:120px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>ShamaGlide</h1>
+
+<p>Protection and Comfort, Together!</p>
+
+<p>शामा ग्लाइड – सुरक्षा और आराम, साथ-साथ!</p>
+
+</header>
+
+<nav>
+
+<a href="#products">Products</a>
+<a href="#repair">Repairing</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section class="section">
+
+<h2>Welcome to ShamaGlide</h2>
+
+<p>Sliding Mosquito Nets, Aluminium Windows & Doors Installation Services.</p>
+
+</section>
+
+<section id="products" class="section">
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Sliding Window</h3>
+<p>Aluminium / Domal / UPVC</p>
+</div>
+
+<div class="card">
+<h3>Sliding Door</h3>
+<p>Strong and smooth sliding doors</p>
+</div>
+
+<div class="card">
+<h3>Sliding Mosquito Net</h3>
+<p>Protection from insects with fresh air</p>
+</div>
+
+<div class="card">
+<h3>Velcro Mosquito Net</h3>
+<p>Affordable mosquito protection</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Price Calculator</h2>
+
+<p>Enter Square Feet</p>
+
+<div class="calculator">
+
+<input id="sqft" type="number" placeholder="Sqft">
+
+<input id="rate" type="number" placeholder="Rate">
+
+<br>
+
+<button onclick="calculate()">Calculate</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+</section>
+
+<section id="repair" class="section">
+
+<h2>Repairing Services</h2>
+
+<p>Normal Sliding Window Palla Roller Change – ₹180</p>
+
+<p>Sliding Door Palla Repair (Window Section) – ₹280</p>
+
+<p>Sliding Door Palla Roller Change – ₹600 / ₹800</p>
+
+</section>
+
+<section id="about" class="section">
+
+<h2>About Us</h2>
+
+<p>Founder & Owner: Manish Kumar Singh</p>
+
+<p>Co-Founder: Awadhesh Kumar Ram</p>
+
+<p>We provide high-quality sliding window and mosquito net solutions.</p>
+
+</section>
+
+<section id="contact" class="section">
+
+<h2>Contact</h2>
+
+<p>Phone: 7003083884</p>
+
+<p>Phone: +91 70447 91907</p>
+
+<p>Email: shamaglide1@gmail.com</p>
+
+<br>
+
+<a href="https://wa.me/917003083884">
+<button>WhatsApp Inquiry</button>
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 ShamaGlide</p>
+
+</footer>
+
+<script>
+
+function calculate(){
+
+let sqft = document.getElementById("sqft").value;
+
+let rate = document.getElementById("rate").value;
+
+let total = sqft * rate;
+
+document.getElementById("result").innerText =
+"Total Price: ₹ " + total;
+
+}
+
+</script>
+
+</body>
+</html>
